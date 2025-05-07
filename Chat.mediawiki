@@ -5,10 +5,10 @@ A veces es necesario poder comunicarnos con otras personas en cualquier parte de
 ==== Programas de Comunicación en la Shell ====
 Los sistemas [[Pubnix]] utilizan una variedad de herramientas para comunicarse dentro de la máquina con otr@s usuari@s. En texto-plano puedes utilizar directamente estos programas desde [[intérpretes de comandos|nuestra Shell]]:
 
-  * [[gab|Gab - Chat asíncrono]]
-  * [[write]]
-  * [[tutorial_basico_de_la_consola#wall: mensajear a tod@s|wall]]
-  * [[talk]]
+[[gab|Gab - Chat asíncrono]]
+[[write]]
+[[tutorial_basico_de_la_consola#wall: mensajear a tod@s|wall]]
+[[talk]]
 
 ===== Salas de Chat =====
 
@@ -20,8 +20,8 @@ El [[irc|IRC]] es una de las formas preferidas de chat de los [[tildes|tildes]].
 === Clientes de IRC ===
 Disponemos de un variopinto repertorio de programas (técnicamente, "[[cliente|clientes]]"), con diferentes filosofías: minimalismo, altamente configurables, [[https://en.wikipedia.org/wiki/Graphical_user_interface|GUI]], [[https://es.wikipedia.org/wiki/Interfaz_de_texto|TUI]], etc. En texto-plano podrás utilizar estos para ingresar a las a salas IRC:
 
-  * [[Catgirl]]
-  * [[Irssi]]
+[[Catgirl]]
+[[Irssi]]
 
 Si deseas conocer integrantes de //texto-plano// en una sala pública, nos podrás acompañar y consultar en en **''#texto-plano@irc.tilde.chat:6697''** (en algunos clientes de IRC esto puede configurarse de esta manera):
 
@@ -47,15 +47,15 @@ XMPP/Jabber tiene pequeñas ventajas con respecto al IRC (colores, emojis) y es 
 
 Estos programas están instalados en nuestra Shell.
 
-  * [[Profanity|Profanity]] - Cliente de XMPP/Jabber instalado en texto-plano.
-  * [[mcabber]] - Cliente de XMMP/Jabber
-  * [[Poezio]] - Cliente de XMPP/Jabber para la terminal.
+[[Profanity|Profanity]] - Cliente de XMPP/Jabber instalado en texto-plano.
+[[mcabber]] - Cliente de XMMP/Jabber
+[[Poezio]] - Cliente de XMPP/Jabber para la terminal.
 
 Adicionalmente puede utilizarlo en dispositivos móviles con aplicaciones compatibles:
 
-  * [[gajim]] - Cliente gráfico de IRC y XMPP/Jabber para BSD/Linux.
-  * [[Conversations]].
-  * [[Monocles]].
+[[gajim]] - Cliente gráfico de IRC y XMPP/Jabber para BSD/Linux.
+[[Conversations]].
+[[Monocles]].
 
 
 
@@ -64,5 +64,5 @@ Adicionalmente puede utilizarlo en dispositivos móviles con aplicaciones compat
 ==== Chat de Voz ====
 La interacción no sólo se limita a transferir ficheros o cadenas de texto en salas compartidas: podremos charlar sincrónicamente por voz (con micrófono).
 
-  * [[mumble|Mumble - Chat de voz grupal]]
+[[mumble|Mumble - Chat de voz grupal]]
 
