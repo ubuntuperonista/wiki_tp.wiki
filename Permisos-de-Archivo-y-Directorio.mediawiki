@@ -18,9 +18,9 @@ Los permisos de uso del archivo describen el accionar que podemos contemplar con
 
 Las letras que identifican de los atributos son los caracteres de los permisos, y son:
 
-| **''r''** |"read", quiere decir lectura, |
-| **''w''** |"write", quiere decir escritura, |
-|**''x''** |"eXecute", quiere decir ejecución |
+| **''r''** | "read", quiere decir lectura, |
+| **''w''** | "write", quiere decir escritura, |
+| **''x''** | "eXecute", quiere decir ejecución |
 
 Para ver los atributos de un directorio, podríamos usar el comando "**ls -l**", que nos informará de los mismos.
 
