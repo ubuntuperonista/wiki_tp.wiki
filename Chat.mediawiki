@@ -21,6 +21,7 @@ El [[irc|IRC]] es una de las formas preferidas de chat de los [[tildes|tildes]].
 Disponemos de un variopinto repertorio de programas (técnicamente, "[[cliente|clientes]]"), con diferentes filosofías: minimalismo, altamente configurables, [[https://en.wikipedia.org/wiki/Graphical_user_interface|GUI]], [[https://es.wikipedia.org/wiki/Interfaz_de_texto|TUI]], etc. En texto-plano podrás utilizar estos para ingresar a las a salas IRC:
 
 [[Catgirl]]
+
 [[Irssi]]
 
 Si deseas conocer integrantes de //texto-plano// en una sala pública, nos podrás acompañar y consultar en en **''#texto-plano@irc.tilde.chat:6697''** (en algunos clientes de IRC esto puede configurarse de esta manera):
@@ -48,13 +49,17 @@ XMPP/Jabber tiene pequeñas ventajas con respecto al IRC (colores, emojis) y es 
 Estos programas están instalados en nuestra Shell.
 
 [[Profanity|Profanity]] - Cliente de XMPP/Jabber instalado en texto-plano.
+
 [[mcabber]] - Cliente de XMMP/Jabber
+
 [[Poezio]] - Cliente de XMPP/Jabber para la terminal.
 
 Adicionalmente puede utilizarlo en dispositivos móviles con aplicaciones compatibles:
 
 [[gajim]] - Cliente gráfico de IRC y XMPP/Jabber para BSD/Linux.
+
 [[Conversations]].
+
 [[Monocles]].
 
 
