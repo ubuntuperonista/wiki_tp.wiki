@@ -6,11 +6,12 @@ Su interfaz es muy sencilla. Su configuración inicial primero es con una interf
 
 Una sesión típica para acceder a [[https://es.wikipedia.org/wiki/Internet_Relay_Chat|IRC]] sería la siguiente:
 
-<file bash>
+<code bash>
 catgirl -h irc.tilde.chat -j '#texto-plano'
-</file>
+</code>
 
 El parámetro **-h** es para indicar el host, que en este caso, su argumento sería **//irc.tilde.chat//**; el parámetro **-j** es para indicar el canal, que en este caso es **//#texto-plano//**. Este simple comando nos conectaría y uniría automáticamente para hablar con otros tildes.
+
 ===Automatización===
 También puedes automatizar la conexión con un fichero de configuración ''~/.config/cargirl/[[tildechat]]''. Una vez que cuentes con dicho archivo, podrás loguearte al IRC Tildechat con:
 
@@ -51,5 +52,6 @@ man catgirl
 
 ===== Ver también =====
 
-  * [[pounce|Pounce]]
-  * [[irssi|Irssi]]
+[[pounce|Pounce]]
+
+[[irssi|Irssi]]
