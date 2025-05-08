@@ -1,0 +1,1 @@
+Wiki original: https://wiki.texto-plano.xyz/
