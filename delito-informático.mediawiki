@@ -11,4 +11,5 @@ A diferencia de un [[hacker]], el //pirata informático// reviste una connotaci�
   * Copias ilegales
   * Vectorización de malware (software maligno)
   * Creación de [[virus informáticos]] de sentido destructivo
-  * [[virus_informaticos#efecto destructivo|Criptovirología]] ("ransomware")
+ 
+Ver: [[virus_informaticos#efecto destructivo|Criptovirología]] ("ransomware")
