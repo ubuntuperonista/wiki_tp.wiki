@@ -7,8 +7,9 @@ Se trata de un [[cliente]] de [[chat]] para escritorio gráfico, capaz de usar p
 
 Como gajim no opera desde la terminal sino que está pensado para usarse desde tu escritorio gráfico, deberás instalarlo en tu propio sistema. Puedes instalar Gajim  instalar en Windows y Linux.
 
-  * [[Instalar Gajim en Windows]] 
-  * [[Instalar Gajim en Ubuntu]]
+[[Instalar Gajim en Windows]] 
+
+[[Instalar Gajim en Ubuntu]]
 
 === Configura tu cliente Gajim con el XMPP de texto-plano ===
 
