@@ -31,6 +31,7 @@ Disfruta de estos programas en forma de [[script|guion]] de [[interpretes de com
 |[[256colores.sh]] |Muestra 256 colores |
 |[[tlinks.sh]] |[[Lector RSS]] |
 |[[theconv.sh]] |Agregador de RSS a [[gopher en texto-plano.xyz|Gopher]] |
+
 ==== Programas en BASIC ====
 
 Estos programas están escritos en diferentes dialectos del [[BASIC|lenguaje BASIC]]. Podrás ejecutarlos en nuestros [[intérpretes de BASIC]]!
@@ -82,7 +83,7 @@ Luego de seguir el [[tutorial de compilación]] podrás utilizar estos programas
 | [[promedio.c]] | Saca un promedio |
 | [[diario_intimo.c]] |Escribe un archivo de diario íntimo |
 | [[ecce.c]] | [[Editores de texto|editor]] [[ecce]] |
-| [[kilo.c]] | [[Editores de texto|editor]] [[|Kilo]] |
+| [[kilo.c]] | [[Editores de texto|editor]] [[kilo|Kilo]] |
 | [[arkurses.c]] |Juego clon de Arkanoid |
 | [[microtetris.c]] |Juego clon de Tetris |
 | [[comequesos.c]] |Juego |
