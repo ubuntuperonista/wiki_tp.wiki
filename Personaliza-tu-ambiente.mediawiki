@@ -24,4 +24,6 @@ Al iniciar por primera vez tu sesión en Texto-plano te encontrarás con una con
 
 [[sfeed|Leé tus noticias suscriptas con sfeed]]
 
+[[rsync|Sincroniza con rsync]]
+
 [[ntp en texto-plano|NTP en texto-plano.xyz]]
