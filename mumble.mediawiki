@@ -9,7 +9,7 @@ Mumble es un protocolo para transmitir voz a través de salas grupales en [[worl
 
 Podrás contactarte a nuestros servidores usando un [[cliente]] de Mumble. 
 
-[[instalar mumble|Mumble]]
+[[instalar mumble|Instalar Mumble]]
 
 [[mumla|Mumla]]
 
