@@ -48,7 +48,7 @@ Al comenzar una partida, cada jugador comienza con:
   * 5 piezas en su punto ''6''
   * otras 5 piezas en su punto ''13''. 
 
-La representación en la [[terminal]] siguiente:
+La representación en la [[terminal_de_computadora|terminal]] siguiente:
 
 <code>
 _____________________________________________________
