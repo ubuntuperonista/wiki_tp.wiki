@@ -1,6 +1,6 @@
 ==Instalar Mumble==
 
-Para poder utilizar nuestros servidores de comunicación hablada debes instalar un cliente [[Mumble||mumble]] en tu sistema.
+Para poder utilizar nuestros servidores de comunicación hablada debes instalar un cliente [[mumble|Mumble]] en tu sistema.
 
 ===En Linux / BSD===
 
